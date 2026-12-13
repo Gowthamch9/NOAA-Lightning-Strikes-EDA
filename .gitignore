@@ -1,18 +1,2 @@
-# Too large for GitHub (>100 MB): keep local only
-Dataset/eda_using_basic_data_functions_in_python_dataset2.csv
-
-# Jupyter
-.ipynb_checkpoints/
-
-# Python
-__pycache__/
-*.pyc
-.venv/
-venv/
-.env
-
-# OS / editor
-.DS_Store
-Thumbs.db
-desktop.ini
-.vscode/
+﻿Dataset/eda_structuring_with_python_dataset2.csv
+Dataset/eda_using_basic_data_functions_in_python_dataset3.csv
